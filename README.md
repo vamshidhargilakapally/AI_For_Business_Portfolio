@@ -12,7 +12,7 @@ Working on these projects improved my understanding of how machine learning mode
 
 ## AI Statement
 
-I used Generative AI tools, including ChatGPT, as a learning and support resource while completing these projects. I used AI to clarify machine learning concepts, understand Python code, troubleshoot errors, and improve my understanding of different algorithms and techniques. It also helped me interpret model evaluation results and organize project explanations. I reviewed the suggestions, tested the code, and made adjustments as needed to complete the projects and improve my understanding of the topics. These experiences helped me become more comfortable using AI tools responsibly as part of the learning and problem-solving process.
+I used Generative AI tools as a learning and support resource while completing these projects. I used AI to clarify machine learning concepts, understand Python code, troubleshoot errors, and improve my understanding of different algorithms and techniques. It also helped me interpret model evaluation results and organize project explanations. I reviewed the suggestions, tested the code, and made adjustments as needed to complete the projects and improve my understanding of the topics. These experiences helped me become more comfortable using AI tools responsibly as part of the learning and problem-solving process.
 
 ## Course Projects
 
